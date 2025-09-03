@@ -16,7 +16,7 @@ export const generateQuestions = async (req, res) => {
     if (!apiKey) return res.status(500).json({ ok: false, message: 'OpenRouter API key missing' });
 
     const url = process.env.OPENROUTER_URL || 'https://openrouter.ai/api/v1/chat/completions';
-    const model = process.env.OPENROUTER_MODEL || 'qwen/qwen3-30b-a3b:free';
+    const model = process.env.OPENROUTER_MODEL || 'moonshotai/kimi-k2:freedeepseek/deepseek-chat-v3-0324:free';
 
     const response = await fetch(url, {
       method: 'POST',
